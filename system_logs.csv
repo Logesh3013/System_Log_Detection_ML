@@ -1,0 +1,25 @@
+timestamp,host,service,event_type,message,label
+2025-11-20 10:00:00,server01,ssh,login,Failed password for user root,1
+2025-11-20 10:05:00,web01,web,access,GET /index.html 200,0
+2025-11-20 10:10:00,server02,ftp,transfer,Large file download complete,0
+2025-11-20 10:15:00,server01,ssh,login,Successful login from 192.168.1.10,0
+2025-11-20 10:20:00,web02,web,access,404 page not found,1
+2025-11-20 10:25:00,server03,system,reboot,System reboot initiated,1
+2025-11-20 10:30:00,server01,ssh,login,Multiple failed logins detected,1
+2025-11-20 10:35:00,server04,disk,utilization,Disk usage exceeded 95% threshold,1
+2025-11-20 10:40:00,server03,cron,execution,Backup script ran successfully,0
+2025-11-20 10:45:00,web03,web,access,POST /api/v1/user/auth 200,0
+2025-12-02 09:00:00,web03,web,access,POST /api/v1/user/auth 200,0
+2025-12-02 09:05:00,db01,sql,injection,Error: SELECT * FROM users WHERE id='1' OR '1'='1',0
+2025-12-02 09:10:00,sys04,cron,execution,Maintenance job finished,0
+2025-12-02 09:15:00,fw01,firewall,alert,High volume of connection requests from single IP,1
+2025-12-02 09:20:00,mail01,smtp,transmission,Email sent to external domain,0
+2025-12-02 09:25:00,server01,ssh,login,Failed password for user admin from 172.16.1.10,1
+2025-12-02 09:30:00,lb02,load_balancer,health,Health probe responded with OK,0
+2025-12-02 09:35:00,server05,disk,utilization,Disk usage exceeded 95% threshold,1
+2025-12-02 09:40:00,server05,cpu,utilization,CPU usage spiked to 99%,0
+2025-12-02 09:45:00,web01,web,access,POST /checkout 200,0
+2025-12-02 09:50:00,server02,ftp,login,Successful login by anonymous,0
+2025-12-02 09:55:00,db01,db,query,Standard select statement executed,0
+2025-12-02 10:00:00,server01,ssh,login,Authentication attempt failure,1
+2025-12-02 10:05:00,fw01,firewall,traffic,Internal traffic logged,0
